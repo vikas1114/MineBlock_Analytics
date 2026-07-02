@@ -1,0 +1,13 @@
+ezdxf>=1.0
+pandas>=2.1
+numpy>=1.26
+pyvista>=0.43
+vtk>=9.2
+matplotlib
+numpydoc
+sphinx
+sphinx-rtd-theme
+recommonmark
+pytest
+PyQt5
+pyvistaqt

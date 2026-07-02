@@ -1,0 +1,11 @@
+venv/
+*.pyc
+.idea/
+.mypy_cache/
+.vscode/
+.pytest_cache/
+docs/_build/
+miningpy.egg-info/
+build/
+dist/
+*.vtkjs
